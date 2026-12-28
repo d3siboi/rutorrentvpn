@@ -243,7 +243,7 @@ RUN apk --update --no-cache add \
     zip \
   && pip3 install --upgrade --break-system-packages pip \
   && pip3 install --break-system-packages cfscrape cloudscraper
-
+RUN ln -sf /usr/bin/php84 /usr/bin/php
 # RARLAB's rar (archive creation) — proprietary shareware, not open source.
 # RARLAB's own policy tolerates personal/home use indefinitely (the "trial"
 # nag never actually expires); a paid license is required for commercial
